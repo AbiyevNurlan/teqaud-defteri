@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Təqaüd Dəftəri — xaricdə təhsil imkanları</title>
+  <meta name="description" content="Profilinizə uyğun təqaüdlər, çatmayan şərtlər və son tarixə qədər hazırlıq planı.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#results">Nəticələrə keç</a>
+  <header class="masthead">
+    <p class="kicker"><span>Azərbaycanlı abituriyent və tələbələr üçün</span><span id="updated"></span></p>
+    <h1>Təqaüd <em>Dəftəri</em></h1>
+    <p class="lede">Hansı təqaüd sizə açıqdır, hansı şərt hələ çatmır və son tarixə qədər nə etməli. Hər məlumatın yanında mənbəyi var.</p>
+  </header>
+
+  <main>
+    <section class="profile" aria-labelledby="profile-title">
+      <h2 id="profile-title"><span class="num">I.</span> Profiliniz</h2>
+      <p class="hint">Bilmədiyinizi boş saxlayın. Profil yalnız bu brauzerdə qalır.</p>
+      <form id="form">
+        <label>Hansı səviyyədə oxumaq istəyirsiniz?
+          <select name="level">
+            <option value="">Hamısı</option>
+            <option value="associate">Subbakalavr</option>
+            <option value="bachelor">Bakalavr</option>
+            <option value="master">Magistratura</option>
+            <option value="phd">Doktorantura</option>
+            <option value="research">Tədqiqat</option>
+          </select>
+        </label>
+        <label>Tədris dili üzrə sertifikat
+          <select name="language">
+            <option value="">Seçilməyib</option>
+            <option value="none">Yoxdur</option>
+            <option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option>
+          </select>
+        </label>
+        <label>Universitetdən qəbul var?
+          <select name="admission"><option value="">Seçilməyib</option><option value="yes">Bəli</option><option value="no">Hələ yox</option></select>
+        </label>
+        <label data-for="bachelor">İxtisas qrupu
+          <select name="field">
+            <option value="">Seçilməyib</option>
+            <option value="stem">Texniki, təbiət, k/t, səhiyyə, xidmət, tibb, xüsusi</option>
+            <option value="other">Digər sahələr</option>
+          </select>
+        </label>
+        <label data-for="bachelor">Qəbul imtahanı balı
+          <input name="exam" type="number" min="0" max="700" step="0.1" inputmode="decimal">
+        </label>
+        <label data-for="master">Bakalavr ÜOMG (100 ballıq)
+          <input name="gpa" type="number" min="0" max="100" step="0.1" inputmode="decimal">
+        </label>
+        <label data-for="master">Bakalavr dərəcəniz
+          <select name="bachelor"><option value="">Seçilməyib</option><option value="yes">Var</option><option value="finishing">Son kursdayam</option><option value="no">Yoxdur</option></select>
+        </label>
+        <label data-for="master">Bitirdiyiniz il
+          <input name="gradYear" type="number" min="1980" max="2035" inputmode="numeric">
+        </label>
+        <label data-for="master">Almaniyada 15 aydan çox yaşamısınız?
+          <select name="livedInGermany"><option value="">Seçilməyib</option><option value="no">Xeyr</option><option value="yes">Bəli</option></select>
+        </label>
+        <button type="reset" class="link">Profili sil</button>
+      </form>
+    </section>
+
+    <section id="results" aria-labelledby="results-title">
+      <h2 id="results-title"><span class="num">II.</span> İmkanlar</h2>
+      <p id="summary" class="hint" role="status">Yüklənir…</p>
+      <p class="notice"><strong>Rəsmi saytdan təsdiqləyin.</strong> Şərtlər və tarixlər dəyişə bilər; bu səhifə rəsmi elanı əvəz etmir. “Yoxlanmayıb” o deməkdir ki, məlumatı təsdiqləməmişik, sizin uyğun olmadığınız demək deyil.</p>
+      <ol id="list" class="entries"></ol>
+    </section>
+
+    <section aria-labelledby="res-title">
+      <h2 id="res-title"><span class="num">III.</span> Açıq resurslar</h2>
+      <ul id="resources" class="resources"></ul>
+    </section>
+  </main>
+
+  <noscript><p class="notice">Bu səhifə üçün JavaScript lazımdır.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

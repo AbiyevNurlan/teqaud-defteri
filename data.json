@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18",
+  "scholarships": [
+    {
+      "id": "az-state-2022-2028",
+      "name": "Xaricdə təhsil üzrə Dövlət Proqramı (2022–2028)",
+      "country": null,
+      "levels": ["bachelor", "master", "phd"],
+      "cycle": "2026/2027",
+      "status": "closed",
+      "deadline": "2026-06-05",
+      "window": null,
+      "covers": ["təhsil xərcləri", "viza və qeydiyyat", "aylıq yaşayış", "tibbi sığorta", "beynəlxalq nəqliyyat", "bank və plastik kart"],
+      "amount": null,
+      "rules": { "admission": "at_application", "language": "C1", "gpaMin": { "master": 81 }, "examMin": { "bachelor": { "stem": 400, "other": 550 } } },
+      "requirements": {
+        "admissionRequired": true,
+        "language": "Tədris dili üzrə ən azı C1 (CEFR) beynəlxalq sertifikat",
+        "bachelor": "Qəbul imtahanında ixtisas qrupundan asılı olaraq ən azı 400 və ya 550 bal",
+        "master": "ÜOMG 81 və yuxarı",
+        "note": "Yalnız təsdiq olunmuş siyahıdakı proqramlar (istisnalar var); rəsmi sənədə baxın"
+      },
+      "sources": [{ "url": "https://dp.edu.az/uploads/fileuploads/2026/05/4ec0f92d30d04271886e0bc82fcae744.pdf", "verifiedOn": "2026-12-18" }],
+      "notes": "Növbəti qəbulun tarixi rəsmi mənbədən yoxlanmayıb."
+    },
+    {
+      "id": "stipendium-hungaricum",
+      "name": "Stipendium Hungaricum",
+      "country": "HU",
+      "levels": ["bachelor", "master", "phd"],
+      "cycle": null,
+      "status": "open",
+      "deadline": "2027-01-15",
+      "window": null,
+      "covers": [],
+      "amount": null,
+      "requirements": { "note": "Göndərən tərəfə də müraciət tələb olunur; ölkə üzrə uyğunluğu tərəfdaş səhifəsindən yoxlayın" },
+      "sources": [{ "url": "https://stipendiumhungaricum.hu/apply/", "verifiedOn": "2026-12-18" }],
+      "notes": "Azərbaycanın göndərən tərəfdaş olması və yerli son tarix rəsmi səhifədən təsdiqlənməyib."
+    },
+    {
+      "id": "turkiye-burslari",
+      "name": "Türkiye Bursları",
+      "country": "TR",
+      "levels": ["associate", "bachelor", "master", "phd", "research"],
+      "cycle": null,
+      "status": "check",
+      "deadline": null,
+      "window": "Ümumi təqaüd: 10 yanvar – 20 fevral (səhifədə il göstərilmir)",
+      "covers": ["aylıq təqaüd", "yaşayış yeri", "tibbi sığorta", "uçuş bileti", "dil kursu"],
+      "amount": null,
+      "requirements": { "note": "Müraciət onlayn və pulsuzdur; dəstək növləri proqrama görə fərqlənə bilər" },
+      "sources": [
+        { "url": "https://www.turkiyeburslari.gov.tr/", "verifiedOn": "2026-12-18" },
+        { "url": "https://www.turkiyeburslari.gov.tr/calendar", "verifiedOn": "2026-12-18" }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "chevening",
+      "name": "Chevening",
+      "country": "GB",
+      "levels": ["master"],
+      "cycle": "2027/2028",
+      "status": "closed",
+      "deadline": null,
+      "window": "Müraciətlər avqust–oktyabr 2026-da qəbul olunub",
+      "covers": [],
+      "amount": null,
+      "requirements": {},
+      "sources": [
+        { "url": "https://www.chevening.org/scholarship/azerbaijan/", "verifiedOn": "2026-12-18" },
+        { "url": "https://www.chevening.org/scholarships/application-timeline/", "verifiedOn": "2026-12-18" }
+      ],
+      "notes": "Növbəti dövrün tarixi elan edilməyib (yoxlanan səhifələrdə)."
+    },
+    {
+      "id": "daad-masters",
+      "name": "DAAD Study Scholarships - Master (all disciplines)",
+      "country": "DE",
+      "levels": ["master"],
+      "cycle": "2027",
+      "status": "closed",
+      "deadline": "2026-10-30",
+      "window": null,
+      "covers": ["aylıq təqaüd", "sığorta ödənişi", "illik tədris müavinəti", "yol müavinəti", "dil kursu dəstəyi"],
+      "amount": { "value": 992, "currency": "EUR", "period": "month" },
+      "rules": { "admission": "before_funding", "language": "proof", "bachelorDegree": { "maxAgeYears": 6 }, "maxMonthsInCountry": 15 },
+      "requirements": {
+        "azerbaijanEligible": true,
+        "note": "Bakalavr dərəcəsi (adətən 6 ildən köhnə olmamaqla), Almaniya universitetinə qəbul, tədris dili biliyi. Təhsil haqqını DAAD ödəmir."
+      },
+      "sources": [{ "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200&origin=32", "verifiedOn": "2026-12-18" }],
+      "notes": "Son tarixlər hər il ikinci rübdə yenilənir."
+    },
+    {
+      "id": "erasmus-mundus",
+      "name": "Erasmus Mundus Joint Masters",
+      "country": "EU",
+      "levels": ["master"],
+      "cycle": null,
+      "status": "varies",
+      "deadline": null,
+      "window": "Proqramların çoxu oktyabr–yanvar arasında qəbul edir",
+      "covers": [],
+      "amount": null,
+      "requirements": { "note": "Dünyanın istənilən ölkəsindən müraciət mümkündür; hər proqramda təqaüd olmaya bilər" },
+      "sources": [{ "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en", "verifiedOn": "2026-12-18" }],
+      "notes": "Dəqiq tarix hər proqramın öz saytındadır."
+    }
+  ],
+  "resources": [
+    {
+      "id": "trims",
+      "name": "TRİMS – dərsliklər və tədris resursları",
+      "type": "textbooks",
+      "language": "az",
+      "license": null,
+      "sources": [{ "url": "https://trims.edu.az/", "verifiedOn": "2026-12-18" }],
+      "notes": "Yalnız keçid verin; təkrar istifadə icazəsi səhifədə göstərilmir."
+    }
+  ]
+}
