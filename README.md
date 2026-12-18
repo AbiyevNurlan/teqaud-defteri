@@ -1,18 +1,37 @@
 # Təqaüd Dəftəri
 
-Azərbaycanlılar üçün təqaüd uyğunlaşdırıcısı: profilə görə şərtlərin yoxlanması, hazırlıq planı və `.ics` təqvimi. Statik səhifə, asılılıq yoxdur.
+Canlı: https://abiyevnurlan.github.io/teqaud-defteri/
+
+**Kimə lazımdır:** oxumaq istəyən, amma hansı təqaüdə müraciət edə biləcəyini bilməyən adama.
+
+## Necə işləyir
+1. Profil yazılır: təhsil səviyyəsi, bal, dil.
+2. Uyğun təqaüdlər və çatmayan şərt göstərilir.
+3. Son tarixə qədər hazırlıq planı və təqvim faylı alınır.
+
+## Bazadakı təqaüdlər (18.12.2026-da yoxlanıb)
+| Təqaüd | Vəziyyət |
+|---|---|
+| Stipendium Hungaricum | açıq, son tarix 15.01.2027 |
+| Türkiye Bursları | ümumi qəbul 10 yanvar – 20 fevral (il göstərilmir) |
+| Erasmus Mundus | tarix proqrama görə dəyişir |
+| Dövlət Proqramı 2022–2028 | 2026/2027 qəbulu bağlanıb |
+| DAAD magistr | bağlanıb (30.10.2026) |
+| Chevening | bağlanıb |
+
+Baza kiçikdir. Stipendium Hungaricum üzrə Azərbaycana aid yerli şərt və son tarix rəsmi səhifədən təsdiqlənməyib.
 
 ## İşə salmaq
 
-ES modul və `fetch` istifadə olunduğu üçün `file://` işləmir. Layihə qovluğundan:
+ES modul və `fetch` istifadə olunduğu üçün `file://` işləmir. Repozitoriya kökündən:
 
     python -m http.server 8765
 
-Sonra `http://localhost:8765/edu/` açın. GitHub Pages-də əlavə quraşdırma lazım deyil (bütün yollar nisbidir).
+Sonra `http://localhost:8765/` açın. GitHub Pages-də əlavə quraşdırma lazım deyil (bütün yollar nisbidir).
 
 ## Test
 
-    node --test edu/match.test.mjs
+    node --test match.test.mjs
 
 ## Data (`data.json`)
 
